@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cafetería de Sebastián - Contacto</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/924/924514.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- ===== MENÚ PRINCIPAL ===== -->
+  <header>
+    <nav class="menu">
+      <ul>
+        <li><a href="index.html"><i class="fa fa-home"></i> INICIO</a></li>
+        <li><a href="nosotros.html"><i class="fa fa-users"></i> NOSOTROS</a></li>
+        <li><a href="blog.html"><i class="fa fa-book"></i> BLOG</a></li>
+        <li><a href="galeria.html"><i class="fa fa-image"></i> GALERÍA</a></li>
+        <li><a href="videos.html"><i class="fa fa-video"></i> VIDEOS</a></li>
+        <li><a href="contacto.html" class="activo"><i class="fa fa-envelope"></i> contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== SECCIÓN DE CONTACTO ===== -->
+  <main>
+    <section class="contacto">
+      <h1>Contáctanos</h1>
+      <p>Si deseas reservar una mesa, dejar un comentario o simplemente saludarnos, completa el formulario y te responderemos pronto.</p>
+
+      <div class="contacto-contenedor">
+        <!-- FORMULARIO -->
+        <form class="formulario" action="#" method="post">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+          <label for="correo">Correo electrónico</label>
+          <input type="email" id="correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+
+          <button type="submit">Enviar mensaje</button>
+        </form>
+
+        <!-- MAPA -->
+        <div class="mapa">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3901.6024643092585!2d-77.0427936851851!3d-12.04637414552297!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c8b27b1f74b3%3A0x55a982ac505d8b56!2sCaf%C3%A9%20de%20Lima!5e0!3m2!1ses!2spe!4v1685123472340!5m2!1ses!2spe"
+            width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== PIE DE PÁGINA ===== -->
+  <footer>
+    <p>© 2025 Cafetería de Sebastián. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
